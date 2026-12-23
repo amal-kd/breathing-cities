@@ -7,9 +7,9 @@
 - `.github/workflows/collect.yml`: runs the collector about once an hour
 
 ## Findings
-1. Over the latest 24-hour period (22 December 2026 to 23 December 2026, IST), Delhi had the highest average PM2.5 at 299.9 µg/m³.
+1. Over the latest 24-hour period (23 December 2026 to 24 December 2026, IST), Delhi had the highest average PM2.5 at 295.2 µg/m³.
 2. The worst AQI reading was 474 in Delhi at 23 December 2026, 04:30 PM IST.
-3. Bengaluru had the lowest average PM2.5 at 34.6 µg/m³. The average PM2.5 across cities was highest around 11:00 PM IST.
+3. Bengaluru had the lowest average PM2.5 at 34.1 µg/m³. The average PM2.5 across cities was highest around 12:00 AM IST.
 
 ## Limitations
 Values are model estimates from Open-Meteo (CAMS), not monitoring station readings.
