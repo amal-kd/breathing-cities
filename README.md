@@ -7,9 +7,9 @@
 - `.github/workflows/collect.yml`: runs the collector about once an hour
 
 ## Findings
-1. Over the latest 24-hour period (31 December 2026 to 01 January 2027, IST), Kolkata had the highest average PM2.5 at 124.5 µg/m³.
-2. The worst AQI reading was 225 in Kolkata at 31 December 2026, 11:30 AM IST.
-3. Bengaluru had the lowest average PM2.5 at 18.2 µg/m³. The average PM2.5 across cities was highest around 7:00 AM IST.
+1. Over the latest 24-hour period (31 December 2026 to 01 January 2027, IST), Kolkata had the highest average PM2.5 at 122.2 µg/m³.
+2. The worst AQI reading was 206 in Kolkata at 31 December 2026, 08:30 PM IST.
+3. Kochi had the lowest average PM2.5 at 21.8 µg/m³. The average PM2.5 across cities was highest around 7:00 AM IST.
 
 ## Limitations
 Values are model estimates from Open-Meteo (CAMS), not monitoring station readings.
